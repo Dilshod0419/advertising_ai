@@ -23,7 +23,7 @@ export default function Header() {
           <Link href="/#faqs" className="hover:text-indigo-600 transition-colors">FAQs</Link>
           <Link href="/#contact" className="hover:text-indigo-600 transition-colors">Bog'lanish</Link>
 
-          {/* ✅ mounted tekshiruvi — hydration xatosini oldini oladi
+          ✅ mounted tekshiruvi — hydration xatosini oldini oladi
           {mounted && (
             <button
               onClick={toggleTheme}
@@ -32,7 +32,7 @@ export default function Header() {
             >
               {darkMode ? <Sun size={18} /> : <Moon size={18} />}
             </button>
-          )} */}
+          )}
         </nav>
       </div>
     </header>
